@@ -1,0 +1,8 @@
+matplotlib
+numpy
+optuna
+pandas
+pyarrow
+pydantic
+sortedcontainers
+tqdm
